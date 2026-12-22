@@ -1,0 +1,16 @@
+terrain rows before cleaning: 4186
+exact duplicate rows: 90
+unique cell IDs after deduplication: 4096
+Converted 180 feet-based elevation values to metres.
+Invalid negative fuel values treated as missing; median imputation applied.
+Slope derived from elevation using 100 m grid spacing.
+Remaining missing values: 0
+scenario_catalog.csv: 3 rows; 0 exact duplicate rows; columns=scenario_id,split,initial_step,last_truth_step,initial_ignition_cell
+checkpoints.csv: 15 rows; 0 exact duplicate rows; columns=scenario_id,cutoff_step,cutoff_minute,forecast_horizon_steps_1,forecast_horizon_steps_2
+calibration_truth.csv: 20480 rows; 0 exact duplicate rows; columns=scenario_id,cutoff_step,cell_id,burning_now,affected_now,new_affected_3,new_affected_6,burnable
+thermal_packets.csv: 60533 rows; 1354 exact duplicate rows; columns=scenario_id,packet_id,source_id,cell_id,event_step,available_step,thermal_value,thermal_unit,quality_hint
+weather_packets.csv: 4087 rows; 171 exact duplicate rows; columns=scenario_id,packet_id,station_id,event_step,available_step,x_m,y_m,wind_speed,speed_unit,wind_from_deg,temp_c,humidity_pct
+sensor_sources.csv: 4 rows; 0 exact duplicate rows; columns=source_id,sensor_type,thermal_units,description
+core_reference/historical_transitions.csv: 12120 rows; 120 exact duplicate rows; columns=scenario_id,fuel_density,moisture,slope_deg,wind_toward_target_ms,distance_m,ignited_next_step
+core_reference/weather.csv: 1571 rows; 35 exact duplicate rows; columns=station_id,hour,x_m,y_m,wind_speed,speed_unit,wind_from_deg,temp_c,humidity_pct
+core_reference/resources.csv: 6 rows; 0 exact duplicate rows; columns=unit_id,start_cell,speed_m_per_min,capacity_cells,cooldown_min
