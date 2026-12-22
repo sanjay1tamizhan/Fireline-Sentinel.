@@ -1,4 +1,3 @@
-```csv
 scenario,seed,policy,burned_area_ha,containment_minutes,contained,suppression_actions,suppressed_cells,travel_m
 BLIND02,11,baseline,10,60,True,0,0,26000
 BLIND02,11,optimised,10,60,True,0,0,26000
@@ -12,4 +11,3 @@ CAL01,22,baseline,5,30,True,0,0,14400
 CAL01,22,optimised,5,30,True,0,0,14400
 CAL01,33,baseline,1,10,True,0,0,4800
 CAL01,33,optimised,1,10,True,0,0,4800
-```
